@@ -1,10 +1,371 @@
 {
   "eliciamoriko1@gmail.com": {
-    "name": "elis",
+    "name": "liz",
     "join_date": "2026-12-07",
-    "last_login": "2026-12-07 23:43",
-    "login_count": 21,
-    "is_pro": false
+    "last_login": "2026-12-09 23:50",
+    "login_count": 31,
+    "is_pro": false,
+    "progress": {
+      "streak_days": 1,
+      "last_active_date": "2026-12-09",
+      "bonus_xp": 190,
+      "spent_xp": 155,
+      "focus_sessions_count": 6,
+      "streak_shield_count": 1,
+      "selected_egg_idx": 1,
+      "pet_hatched": true,
+      "pet_note": "selesai sesi fokus!",
+      "food_count": 9,
+      "drink_count": 6,
+      "sleep_count": 0,
+      "custom_theme": "Sunset Peach (Senja Hangat)",
+      "custom_accent_color": "#ca0cde",
+      "language": "ID",
+      "history": [
+        {
+          "aktivitas": "Pomodoro selesai",
+          "kategori": "Fokus",
+          "xp": 15,
+          "waktu": "09/12/2026 23:51"
+        },
+        {
+          "aktivitas": "Tambah task: kimia",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 23:50"
+        },
+        {
+          "aktivitas": "Tambah task: beljaar fisika",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 23:50"
+        },
+        {
+          "aktivitas": "Pomodoro selesai",
+          "kategori": "Fokus",
+          "xp": 15,
+          "waktu": "09/12/2026 23:46"
+        },
+        {
+          "aktivitas": "Pomodoro selesai",
+          "kategori": "Fokus",
+          "xp": 15,
+          "waktu": "09/12/2026 23:09"
+        },
+        {
+          "aktivitas": "Pomodoro selesai",
+          "kategori": "Fokus",
+          "xp": 15,
+          "waktu": "09/12/2026 22:41"
+        },
+        {
+          "aktivitas": "Pomodoro selesai",
+          "kategori": "Fokus",
+          "xp": 15,
+          "waktu": "09/12/2026 22:36"
+        },
+        {
+          "aktivitas": "Beli Streak Shield (-15 XP)",
+          "kategori": "Streak Shield",
+          "xp": -15,
+          "waktu": "09/12/2026 22:35"
+        },
+        {
+          "aktivitas": "Selesai task: y",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09/12/2026 22:35"
+        },
+        {
+          "aktivitas": "Selesai task: y",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09/12/2026 22:34"
+        },
+        {
+          "aktivitas": "Selesai task: y",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09/12/2026 22:34"
+        },
+        {
+          "aktivitas": "Selesai task: y",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09/12/2026 22:34"
+        },
+        {
+          "aktivitas": "Selesai task: y",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09/12/2026 22:34"
+        },
+        {
+          "aktivitas": "Selesai task: y",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09/12/2026 22:34"
+        },
+        {
+          "aktivitas": "Selesai task: y",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09/12/2026 22:34"
+        },
+        {
+          "aktivitas": "Batalkan selesai: y",
+          "kategori": "Belajar",
+          "xp": -25,
+          "waktu": "09/12/2026 22:34"
+        },
+        {
+          "aktivitas": "Selesai task: y",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09/12/2026 22:34"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 9, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 22:05"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 8, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 22:05"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 7, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 22:05"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 6, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 22:05"
+        },
+        {
+          "aktivitas": "Pomodoro selesai",
+          "kategori": "Fokus",
+          "xp": 15,
+          "waktu": "09/12/2026 22:00"
+        },
+        {
+          "aktivitas": "Tambah task: y",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:51"
+        },
+        {
+          "aktivitas": "Tambah task: y",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:51"
+        },
+        {
+          "aktivitas": "Tambah task: y",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:51"
+        },
+        {
+          "aktivitas": "Tambah task: y",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:51"
+        },
+        {
+          "aktivitas": "Tambah task: y",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:51"
+        },
+        {
+          "aktivitas": "Tambah task: y",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:51"
+        },
+        {
+          "aktivitas": "Tambah task: y",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:51"
+        },
+        {
+          "aktivitas": "Tambah task: y",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:51"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 5, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 4, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 3, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 2, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Give Sunflare Fox drink (-5 XP) [Total: Food 1, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Give Sunflare Fox drink (-5 XP) [Total: Food 1, Drink 5, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Give Sunflare Fox drink (-5 XP) [Total: Food 1, Drink 4, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Give Sunflare Fox drink (-5 XP) [Total: Food 1, Drink 3, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Give Sunflare Fox drink (-5 XP) [Total: Food 1, Drink 2, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Give Sunflare Fox drink (-5 XP) [Total: Food 1, Drink 1, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Feed Sunflare Fox (-10 XP) [Total: Food 1, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:49"
+        },
+        {
+          "aktivitas": "Crack Sunburst Egg (-20 XP) -> You got Sunflare Fox!",
+          "kategori": "Pet Hatch",
+          "xp": -20,
+          "waktu": "09/12/2026 21:47"
+        },
+        {
+          "aktivitas": "Selesai: PR Matematika Bab Turunan",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09:15"
+        },
+        {
+          "aktivitas": "Selesai: Coding Python Streamlit Project",
+          "kategori": "Coding",
+          "xp": 25,
+          "waktu": "18:00"
+        },
+        {
+          "aktivitas": "Pet egg hatched! Keep your pet healthy unlocked",
+          "kategori": "Pet Hatch",
+          "xp": -10,
+          "waktu": "08:00"
+        }
+      ],
+      "tasks": [
+        {
+          "No": 1,
+          "Selesai": true,
+          "Kegiatan": "y",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 2,
+          "Selesai": true,
+          "Kegiatan": "y",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 3,
+          "Selesai": true,
+          "Kegiatan": "y",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 4,
+          "Selesai": true,
+          "Kegiatan": "y",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 5,
+          "Selesai": true,
+          "Kegiatan": "y",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 6,
+          "Selesai": true,
+          "Kegiatan": "y",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 7,
+          "Selesai": true,
+          "Kegiatan": "y",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 8,
+          "Selesai": true,
+          "Kegiatan": "y",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 9,
+          "Selesai": false,
+          "Kegiatan": "beljaar fisika",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 10,
+          "Selesai": false,
+          "Kegiatan": "kimia",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        }
+      ]
+    }
   },
   "evirayana.@gmail.com": {
     "name": "aja",
@@ -12,5 +373,1392 @@
     "last_login": "2026-12-07 22:31",
     "login_count": 1,
     "is_pro": false
+  },
+  "ellonlov27@gmail.com": {
+    "name": "elis",
+    "join_date": "2026-12-09",
+    "last_login": "2026-12-09 23:57",
+    "login_count": 7,
+    "is_pro": true,
+    "progress": {
+      "streak_days": 1,
+      "last_active_date": "2026-12-09",
+      "bonus_xp": 2930,
+      "spent_xp": 2180,
+      "focus_sessions_count": 2,
+      "streak_shield_count": 0,
+      "selected_egg_idx": 0,
+      "pet_hatched": true,
+      "pet_note": "selesai sesi fokus!",
+      "food_count": 25,
+      "drink_count": 52,
+      "sleep_count": 83,
+      "custom_theme": "Cherry Blossom (Pink Imut)",
+      "custom_accent_color": "#ec00fa",
+      "language": "ID",
+      "history": [
+        {
+          "aktivitas": "Pomodoro selesai",
+          "kategori": "Fokus",
+          "xp": 15,
+          "waktu": "09/12/2026 23:59"
+        },
+        {
+          "aktivitas": "Pomodoro selesai",
+          "kategori": "Fokus",
+          "xp": 15,
+          "waktu": "09/12/2026 23:55"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 83]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 82]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 81]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 80]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 79]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 78]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 77]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 76]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 75]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 74]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 73]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 72]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 71]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 70]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 69]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 68]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 67]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 66]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 65]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 64]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 63]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 62]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 61]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 60]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 59]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 58]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 57]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 56]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 55]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 54]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 53]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 52]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 51]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 50]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 49]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 48]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 47]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 46]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 45]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 44]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 43]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 42]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 41]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 40]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 39]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 38]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 37]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 36]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 35]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 34]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 33]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 32]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 31]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 30]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 29]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 28]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 27]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 26]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 25]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 24]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 23]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 22]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 21]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 20]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 19]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 18]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 17]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 16]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 15]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 14]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 13]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 12]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 11]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 10]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 9]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 8]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 7]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 6]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 5]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 4]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 3]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 2]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Mossy Sprout sleep & rest (-20 XP) [Total: Food 25, Drink 52, Sleep 1]",
+          "kategori": "Pet Care",
+          "xp": -20,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 52, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 51, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 50, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 49, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 48, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 47, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 46, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 45, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 44, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 43, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 42, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 41, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 40, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 39, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 38, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 37, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 36, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 35, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 34, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 33, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 32, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 31, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 30, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 29, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 28, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 27, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 26, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 25, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 24, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 23, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 22, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 21, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 20, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 19, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 18, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 17, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 16, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 15, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 14, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 13, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 12, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 11, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 10, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 9, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 8, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 7, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 6, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 5, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 4, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 3, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 2, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Give Mossy Sprout drink (-5 XP) [Total: Food 25, Drink 1, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -5,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 25, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 24, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 23, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 22, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 21, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 20, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 19, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 18, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 17, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 16, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 15, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 14, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 13, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 12, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 11, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 10, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 9, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 8, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 7, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 6, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 5, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 4, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 3, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 2, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Feed Mossy Sprout (-10 XP) [Total: Food 1, Drink 0, Sleep 0]",
+          "kategori": "Pet Care",
+          "xp": -10,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:41"
+        },
+        {
+          "aktivitas": "Admin Boost (+100 XP)",
+          "kategori": "Admin",
+          "xp": 100,
+          "waktu": "09/12/2026 21:40"
+        },
+        {
+          "aktivitas": "Tambah task: kdkd",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: dk",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: dk",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: kd",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: dk",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: kk",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: dkkdkdkdkdkkd",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: dk",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: dk",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: kdkdkdkd",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: dd",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: dkkdkdk",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: kdkdkkd",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: kdkdkd",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:34"
+        },
+        {
+          "aktivitas": "Tambah task: main",
+          "kategori": "Belajar",
+          "xp": 0,
+          "waktu": "09/12/2026 21:33"
+        },
+        {
+          "aktivitas": "Crack Sprout Egg (-10 XP) -> You got Mossy Sprout!",
+          "kategori": "Pet Hatch",
+          "xp": -10,
+          "waktu": "09/12/2026 21:15"
+        },
+        {
+          "aktivitas": "Selesai: PR Matematika Bab Turunan",
+          "kategori": "Belajar",
+          "xp": 25,
+          "waktu": "09:15"
+        },
+        {
+          "aktivitas": "Selesai: Coding Python Streamlit Project",
+          "kategori": "Coding",
+          "xp": 25,
+          "waktu": "18:00"
+        },
+        {
+          "aktivitas": "Pet egg hatched! Keep your pet healthy unlocked",
+          "kategori": "Pet Hatch",
+          "xp": -10,
+          "waktu": "08:00"
+        }
+      ],
+      "tasks": [
+        {
+          "No": 1,
+          "Selesai": false,
+          "Kegiatan": "main",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 2,
+          "Selesai": false,
+          "Kegiatan": "kdkdkd",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 3,
+          "Selesai": false,
+          "Kegiatan": "kdkdkkd",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 4,
+          "Selesai": false,
+          "Kegiatan": "dkkdkdk",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 5,
+          "Selesai": false,
+          "Kegiatan": "dd",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 6,
+          "Selesai": true,
+          "Kegiatan": "kdkdkdkd",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 7,
+          "Selesai": true,
+          "Kegiatan": "dk",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 8,
+          "Selesai": true,
+          "Kegiatan": "dk",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 9,
+          "Selesai": false,
+          "Kegiatan": "dkkdkdkdkdkkd",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 10,
+          "Selesai": false,
+          "Kegiatan": "kk",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 11,
+          "Selesai": false,
+          "Kegiatan": "dk",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 12,
+          "Selesai": true,
+          "Kegiatan": "kd",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 13,
+          "Selesai": false,
+          "Kegiatan": "dk",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 14,
+          "Selesai": false,
+          "Kegiatan": "dk",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        },
+        {
+          "No": 15,
+          "Selesai": false,
+          "Kegiatan": "kdkd",
+          "Kategori": "Belajar",
+          "Durasi (mnt)": 25
+        }
+      ]
+    }
   }
 }
